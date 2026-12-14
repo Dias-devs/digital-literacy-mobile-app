@@ -55,7 +55,7 @@ Open-ended chat, unrestricted web browsing, algorithmically varied/auto-generate
 Current stage: Analysis, design, and pre-defense preparation.
 
 &nbsp;&nbsp;The project proposal, preliminary literature review, existing-system comparison, technology comparison, initial requirements, and verification and evaluation plan have been drafted. <br />
-&nbsp;&nbsp;The formal System Context, Use Case, and Component diagrams, visual prototype, and application implementation remain pending until completed and reviewed. <br />
+&nbsp;&nbsp;The System Context, Use Case, and Component diagrams, as well as the visual prototype screens, have been added to the repository. The mobile application and backend have not yet been implemented, and functional testing has not yet been performed. <br />
 &nbsp;&nbsp;No completed application, executed functional tests, or user-pilot results are claimed at this stage.
 
 ## Selected Technologies
